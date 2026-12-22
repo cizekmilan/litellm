@@ -1,0 +1,13 @@
+diff --git a/.venv/lib/python3.13/site-packages/litellm/router_api.py b/.venv/lib/python3.13/site-packages/litellm/router_api.py
+--- a/.venv/lib/python3.13/site-packages/litellm/router_api.py
++++ b/.venv/lib/python3.13/site-packages/litellm/router_api.py
+@@ -1199,3 +1199,8 @@
+-PLAIN_SETTING_ATTRIBUTES: Final[frozenset[str]] = frozenset({"num_retries", "max_fallbacks", "retry_after", "timeout"})
++PLAIN_SETTING_ATTRIBUTES: Final[frozenset[str]] = frozenset(
++    {
++        "num_retries", "max_fallbacks", "retry_after", "timeout",
++        "model_group_affinity_config", "deployment_affinity_ttl_seconds",
++    }
++)
+ # Former attributes whose value lives under another name, assignable through a changeset.
+ ASSIGNABLE_ALIASES: Final[Mapping[str, str]] = MappingProxyType({"model_group_alias": "_core_model_group_alias"})
